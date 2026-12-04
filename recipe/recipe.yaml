@@ -3,9 +3,9 @@ schema_version: 1
 context:
   name: fetchez
   python_min: "3.12"
-  version: "0.13.4"
+  version: "0.13.5"
   build_number: 0
-  sha256: "7022a07ba1ca7e6ecb90a4d84c1fb9bf6d2eb8068dd4eaf6308279bf52adb002"
+  sha256: "08d795835b3d70af66922f47ae3a7f5ad9e057fcecf30fd338fc35b0e257d3c3"
 
 package:
   name: ${{ name | lower }}
