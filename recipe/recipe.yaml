@@ -45,6 +45,7 @@ requirements:
     - boto3
     - copernicusmarine
     - rasterio
+    - h5py
 
 tests:
   - python:
