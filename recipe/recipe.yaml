@@ -3,9 +3,9 @@ schema_version: 1
 context:
   name: fetchez
   python_min: "3.12"
-  version: "0.14.2"
+  version: "0.14.3"
   build_number: 0
-  sha256: "41d3dcddca83b568ca38b13e9589e360a29c9d8602dc7bf061abf5cfb50b8496"
+  sha256: "1cdb499161b9c856dde3b0e439833b1c842d1689d7c0dd5e7a67e2aea4c78cea"
 
 package:
   name: ${{ name | lower }}
@@ -45,6 +45,7 @@ requirements:
     - boto3
     - copernicusmarine
     - rasterio
+    - h5py
 
 tests:
   - python:
